@@ -1,0 +1,3 @@
+[error] Failed to load resource: the server responded with a status of 404 (File not found)
+        http://localhost:8013/data/tidak-ada.json
+[error] Gagal memuat data/tidak-ada.json: HTTP 404 File not found  (js/galeri.js)
